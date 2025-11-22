@@ -1,0 +1,22 @@
+vosk
+pyttsx3
+pyaudio
+pyautogui
+pywhatkit
+#webbrowser
+fpdf
+python-pptx
+requests
+beautifulsoup4
+pyqt5
+reportlab
+speechrecognition
+# AI-related packages
+openai
+groq
+transformers
+torch
+numpy
+# Additional utilities
+python-dotenv
+colorama
