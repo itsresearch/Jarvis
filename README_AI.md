@@ -1,6 +1,6 @@
 # 🤖 AI-Enhanced Jarvis Voice Assistant
 
-An intelligent voice assistant powered by multiple AI services, designed to be fast, responsive, and context-aware. This enhanced version integrates various free and paid AI services to provide a more intelligent and natural interaction experience.
+An intelligent voice assistant powered by multiple AI services, designed to be fast, responsive, and context-aware. This enhanced version integrates various free AI services to provide a more intelligent and natural interaction experience.
 
 ## 🚀 Features
 
@@ -258,7 +258,7 @@ python -m pytest tests/
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License
 
 ## 🙏 Acknowledgments
 

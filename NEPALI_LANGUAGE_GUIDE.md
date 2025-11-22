@@ -2,8 +2,6 @@
 
 ## 🎯 **Nepali Language Support**
 
-Your Advanced AI Jarvis now supports **Nepali language commands** and **conversational interactions** like the AI assistant in the [YouTube video](https://youtu.be/CqSsGvg0Mls?si=zJxJEqxTtwyFUs-B)!
-
 ### 🇳🇵 **Nepali Commands You Can Use:**
 
 #### **App Opening (एप खोल्ने):**
@@ -56,7 +54,7 @@ Your Advanced AI Jarvis now supports **Nepali language commands** and **conversa
 ## 🗣️ **Conversational AI Features**
 
 ### **Natural Responses:**
-Jarvis now responds like a friendly AI assistant with:
+Jarvis responds like a friendly AI assistant with:
 - **Varied responses** - Different ways to say the same thing
 - **Contextual understanding** - Understands what you're asking
 - **Helpful suggestions** - Offers to help with related tasks
@@ -255,7 +253,7 @@ python test_nepali_support.py
 
 ## 🚀 **Ready to Use!**
 
-Your Advanced AI Jarvis now supports:
+Advanced AI Jarvis now supports:
 - 🇳🇵 **Nepali language commands** - Speak naturally in Nepali
 - 🗣️ **Conversational AI** - Like the video you referenced
 - 🎤 **Voice interruption** - Stops when you speak
@@ -277,5 +275,3 @@ python main_ai_enhanced.py
 ```bash
 python test_nepali_support.py
 ```
-
-Your Jarvis is now fully conversational and supports Nepali commands just like the AI assistant in the video! 🚀 
